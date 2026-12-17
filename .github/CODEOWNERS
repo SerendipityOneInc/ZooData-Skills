@@ -1,9 +1,11 @@
 # Default owner for all files
-* @zoodata
+* @SerendipityOneInc/data
 
 # Skill files
-/amazon-analysis/ @zoodata
-/zoodata/ @zoodata
+/amazon-analysis/ @SerendipityOneInc/data
+/zoodata/ @SerendipityOneInc/data
 
 # CLI script
-/amazon-analysis/scripts/ @zoodata
+/amazon-analysis/scripts/ @SerendipityOneInc/data
+
+/.github/ @SerendipityOneInc/data-admin
